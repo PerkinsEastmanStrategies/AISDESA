@@ -600,7 +600,7 @@ OPT-MW-005-01,MW-005,MW-005a,Yes,0,Source,SingleResponse,SR-MW-005-MW-005A,1,1,F
 OPT-MW-005-02,MW-005,MW-005a,No,1,Source,SingleResponse,SR-MW-005-MW-005A,1,1,False,,20,True,MW and Counseling Suite,21
 OPT-MW-005-03,MW-005,MW-005a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-MW-005-MW-005A,0,0,True,,30,True,MW and Counseling Suite,22
 OPT-MW-006-01,MW-006,MW-006a,Built-in lockable casework is provided,1,Source,SingleResponse,SR-MW-006-MW-006A,1,1,False,,10,True,MW and Counseling Suite,24
-OPT-MW-006-02,MW-006,MW-006a,Mobile lockable storage is provided,0.5,Source,SingleResponse,SR-MW-006-MW-006A,1,1,False,,20,True,MW and Counseling Suite,25
+OPT-MW-006-02,MW-006,MW-006a,Mobile lockable storage is provided,1,Source,SingleResponse,SR-MW-006-MW-006A,1,1,False,,20,True,MW and Counseling Suite,25
 OPT-MW-006-03,MW-006,MW-006a,No lockable storage is provided,0,Source,SingleResponse,SR-MW-006-MW-006A,1,1,False,,30,True,MW and Counseling Suite,26
 OPT-MW-006-04,MW-006,MW-006a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-MW-006-MW-006A,0,0,True,,40,True,MW and Counseling Suite,27
 OPT-MW-007-01,MW-007,MW-007a,A thermostat is provided that has adjustable temperature controls,1,Source,SingleResponse,SR-MW-007-MW-007A,1,1,False,,10,True,MW and Counseling Suite,29
@@ -1627,7 +1627,7 @@ OPT-MS-021-05,MS-021,MS-021e,None of the above,0,Source,SingleResponse,SR-MS-021
 OPT-MS-022-01,MS-022,MS-022i,Less than half,,Inventory,Inventory,REC-MS-022-MS-022I,0,0,False,,10,True,Maker Space,116
 OPT-MS-022-02,MS-022,MS-022i,About half,,Inventory,Inventory,REC-MS-022-MS-022I,0,0,False,,20,True,Maker Space,117
 OPT-MS-022-03,MS-022,MS-022i,Most of the wall,,Inventory,Inventory,REC-MS-022-MS-022I,0,0,False,,30,True,Maker Space,118
-OPT-MS-023-01,MS-023,MS-023a,Interior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-MS-023-MS-023A,1,1,False,,10,True,Maker Space,120
+OPT-MS-023-01,MS-023,MS-023i,Interior windows and doors with glass can be covered with a single movement,,Inventory,Inventory,REC-MS-023-MS-023I,0,0,False,,10,True,Maker Space,120
 OPT-MS-023-02,MS-023,MS-023b,Exterior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-MS-023-MS-023B,1,1,False,,20,True,Maker Space,121
 OPT-MS-023-03,MS-023,MS-023i,There is an area large enough for a full class to easily get out of sight to shelter-in-place (without needing to cover windows or doors with glass),,Inventory,Inventory,REC-MS-023-MS-023I,0,0,False,,30,True,Maker Space,122
 OPT-MS-023-04,MS-023,MS-023d,Interior door hardware is lockable from inside the space with a push button or thumb turn lock,1,Source,SingleResponse,SR-MS-023-MS-023D,1,1,False,,40,True,Maker Space,123
@@ -2299,7 +2299,7 @@ OPT-MC-026-03,MC-026,MC-026i,Most of the wall,,Inventory,Inventory,REC-MC-026-MC
 OPT-MC-027-01,MC-027,MC-027a,Sightline from Office to Reading Room,1,Source,SingleResponse,SR-MC-027-MC-027A,1,1,False,,10,True,Library Media Center,146
 OPT-MC-027-02,MC-027,MC-027b,Sightline from Workroom to Reading Room,1,Source,SingleResponse,SR-MC-027-MC-027B,1,1,False,,20,True,Library Media Center,147
 OPT-MC-027-03,MC-027,MC-027c,None of the above,0,Source,SingleResponse,SR-MC-027-MC-027C,1,1,False,,30,True,Library Media Center,148
-OPT-MC-028-01,MC-028,MC-028a,Interior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-MC-028-MC-028A,1,1,False,,10,True,Library Media Center,150
+OPT-MC-028-01,MC-028,MC-028i,Interior windows and doors with glass can be covered with a single movement,,Inventory,Inventory,REC-MC-028-MC-028I,0,0,False,,10,True,Library Media Center,150
 OPT-MC-028-02,MC-028,MC-028b,Exterior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-MC-028-MC-028B,1,1,False,,20,True,Library Media Center,151
 OPT-MC-028-03,MC-028,MC-028c,Interior door hardware is lockable from inside the space with a push button or thumb turn lock,1,Source,SingleResponse,SR-MC-028-MC-028C,1,1,False,,30,True,Library Media Center,152
 OPT-MC-028-04,MC-028,MC-028d,None of the above,0,Source,SingleResponse,SR-MC-028-MC-028D,1,1,False,,40,True,Library Media Center,153
@@ -3100,7 +3100,7 @@ OPT-EM-021-05,EM-021,EM-021e,None of the above,0,Source,SingleResponse,SR-EM-021
 OPT-EM-022-01,EM-022,EM-022i,Less than half,,Inventory,Inventory,REC-EM-022-EM-022I,0,0,False,,10,True,Empower Center,109
 OPT-EM-022-02,EM-022,EM-022i,About half,,Inventory,Inventory,REC-EM-022-EM-022I,0,0,False,,20,True,Empower Center,110
 OPT-EM-022-03,EM-022,EM-022i,Most of the wall,,Inventory,Inventory,REC-EM-022-EM-022I,0,0,False,,30,True,Empower Center,111
-OPT-EM-023-01,EM-023,EM-023a,Interior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-EM-023-EM-023A,1,1,False,,10,True,Empower Center,113
+OPT-EM-023-01,EM-023,EM-023i,Interior windows and doors with glass can be covered with a single movement,,Inventory,Inventory,REC-EM-023-EM-023I,0,0,False,,10,True,Empower Center,113
 OPT-EM-023-02,EM-023,EM-023b,Exterior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-EM-023-EM-023B,1,1,False,,20,True,Empower Center,114
 OPT-EM-023-03,EM-023,EM-023i,There is an area large enough for a full class to easily get out of sight to shelter-in-place (without needing to cover windows or doors with glass),,Inventory,Inventory,REC-EM-023-EM-023I,0,0,False,,30,True,Empower Center,115
 OPT-EM-023-04,EM-023,EM-023d,Interior door hardware is lockable from inside the space with a push button or thumb turn lock,1,Source,SingleResponse,SR-EM-023-EM-023D,1,1,False,,40,True,Empower Center,116
@@ -3542,7 +3542,7 @@ OPT-LI-010-05,LI-010,LI-010e,None of the above,0,Source,SingleResponse,SR-LI-010
 OPT-LI-011-01,LI-011,LI-011i,Less than half,,Inventory,Inventory,REC-LI-011-LI-011I,0,0,False,,10,True,Low Intensity Lab,49
 OPT-LI-011-02,LI-011,LI-011i,About half,,Inventory,Inventory,REC-LI-011-LI-011I,0,0,False,,20,True,Low Intensity Lab,50
 OPT-LI-011-03,LI-011,LI-011i,Most of the wall,,Inventory,Inventory,REC-LI-011-LI-011I,0,0,False,,30,True,Low Intensity Lab,51
-OPT-LI-012-01,LI-012,LI-012a,Interior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-LI-012-LI-012A,1,1,False,,10,True,Low Intensity Lab,53
+OPT-LI-012-01,LI-012,LI-012i,Interior windows and doors with glass can be covered with a single movement,,Inventory,Inventory,REC-LI-012-LI-012I,0,0,False,,10,True,Low Intensity Lab,53
 OPT-LI-012-02,LI-012,LI-012b,Exterior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-LI-012-LI-012B,1,1,False,,20,True,Low Intensity Lab,54
 OPT-LI-012-03,LI-012,LI-012i,There is an area large enough for a full class to easily get out of sight to shelter-in-place (without needing to cover windows or doors with glass),,Inventory,Inventory,REC-LI-012-LI-012I,0,0,False,,30,True,Low Intensity Lab,55
 OPT-LI-012-04,LI-012,LI-012d,Interior door hardware is lockable from inside the space with a push button or thumb turn lock,1,Source,SingleResponse,SR-LI-012-LI-012D,1,1,False,,40,True,Low Intensity Lab,56
@@ -3682,7 +3682,7 @@ OPT-MI-011-05,MI-011,MI-011e,None of the above,0,Source,SingleResponse,SR-MI-011
 OPT-MI-012-01,MI-012,MI-012i,Less than half,,Inventory,Inventory,REC-MI-012-MI-012I,0,0,False,,10,True,Medium Intensity Lab,54
 OPT-MI-012-02,MI-012,MI-012i,About half,,Inventory,Inventory,REC-MI-012-MI-012I,0,0,False,,20,True,Medium Intensity Lab,55
 OPT-MI-012-03,MI-012,MI-012i,Most of the wall,,Inventory,Inventory,REC-MI-012-MI-012I,0,0,False,,30,True,Medium Intensity Lab,56
-OPT-MI-013-01,MI-013,MI-013a,Interior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-MI-013-MI-013A,1,1,False,,10,True,Medium Intensity Lab,58
+OPT-MI-013-01,MI-013,MI-013i,Interior windows and doors with glass can be covered with a single movement,,Inventory,Inventory,REC-MI-013-MI-013I,0,0,False,,10,True,Medium Intensity Lab,58
 OPT-MI-013-02,MI-013,MI-013b,Exterior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-MI-013-MI-013B,1,1,False,,20,True,Medium Intensity Lab,59
 OPT-MI-013-03,MI-013,MI-013i,There is an area large enough for a full class to easily get out of sight to shelter-in-place (without needing to cover windows or doors with glass),,Inventory,Inventory,REC-MI-013-MI-013I,0,0,False,,30,True,Medium Intensity Lab,60
 OPT-MI-013-04,MI-013,MI-013d,Interior door hardware is lockable from inside the space with a push button or thumb turn lock,1,Source,SingleResponse,SR-MI-013-MI-013D,1,1,False,,40,True,Medium Intensity Lab,61
@@ -3756,7 +3756,7 @@ OPT-MI-026-02,MI-026,MI-026i,Exterior door directly outside the space,,Inventory
 OPT-MI-026-03,MI-026,MI-026i,Neither,,Inventory,Inventory,REC-MI-026-MI-026I,0,0,False,,30,True,Medium Intensity Lab,142
 OPT-MI-026-04,MI-026,MI-026i,Unable to assess (note reason),,Inventory,Inventory,REC-MI-026-MI-026I,0,0,True,,40,True,Medium Intensity Lab,143
 OPT-MI-027-01,MI-027,MI-027a,Yes,1,Source,SingleResponse,SR-MI-027-MI-027A,1,1,False,,10,True,Medium Intensity Lab,145
-OPT-MI-027-02,MI-027,MI-027a,"No, though not needed for this program",,Excluded / not applicable,SingleResponse,SR-MI-027-MI-027A,0,0,True,,20,True,Medium Intensity Lab,146
+OPT-MI-027-02,MI-027,MI-027a,"No, though not needed for this program",1,Source,SingleResponse,SR-MI-027-MI-027A,1,1,False,,20,True,Medium Intensity Lab,146
 OPT-MI-027-03,MI-027,MI-027a,"No, but would benefit the program",0,Source,SingleResponse,SR-MI-027-MI-027A,1,1,False,,30,True,Medium Intensity Lab,147
 OPT-MI-027-04,MI-027,MI-027a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-MI-027-MI-027A,0,0,True,,40,True,Medium Intensity Lab,148
 OPT-MI-028-01,MI-028,MI-028i,PA speaker,,Inventory,Inventory,REC-MI-028-MI-028I,0,0,False,,10,True,Medium Intensity Lab,150
@@ -3841,7 +3841,7 @@ OPT-HI-016-05,HI-016,HI-016e,None of the above,0,Source,SingleResponse,SR-HI-016
 OPT-HI-017-01,HI-017,HI-017i,Less than half,,Inventory,Inventory,REC-HI-017-HI-017I,0,0,False,,10,True,High Intensity Lab,78
 OPT-HI-017-02,HI-017,HI-017i,About half,,Inventory,Inventory,REC-HI-017-HI-017I,0,0,False,,20,True,High Intensity Lab,79
 OPT-HI-017-03,HI-017,HI-017i,Most of the wall,,Inventory,Inventory,REC-HI-017-HI-017I,0,0,False,,30,True,High Intensity Lab,80
-OPT-HI-018-01,HI-018,HI-018a,Interior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-HI-018-HI-018A,1,1,False,,10,True,High Intensity Lab,82
+OPT-HI-018-01,HI-018,HI-018i,Interior windows and doors with glass can be covered with a single movement,,Inventory,Inventory,REC-HI-018-HI-018I,0,0,False,,10,True,High Intensity Lab,82
 OPT-HI-018-02,HI-018,HI-018b,Exterior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-HI-018-HI-018B,1,1,False,,20,True,High Intensity Lab,83
 OPT-HI-018-03,HI-018,HI-018i,There is an area large enough for a full class to easily get out of sight to shelter-in-place (without needing to cover windows or doors with glass),,Inventory,Inventory,REC-HI-018-HI-018I,0,0,False,,30,True,High Intensity Lab,84
 OPT-HI-018-04,HI-018,HI-018d,Interior door hardware is lockable from inside the space with a push button or thumb turn lock,1,Source,SingleResponse,SR-HI-018-HI-018D,1,1,False,,40,True,High Intensity Lab,85
@@ -4806,7 +4806,7 @@ OPT-DN-025-02,DN-025,DN-025a,Mini-blinds are provided,0.5,Source,SingleResponse,
 OPT-DN-025-03,DN-025,DN-025a,Other (please note),0.25,Source,SingleResponse,SR-DN-025-DN-025A,1,1,False,,30,True,Performing Arts,425
 OPT-DN-025-04,DN-025,DN-025a,No window coverings are provided,0,Source,SingleResponse,SR-DN-025-DN-025A,1,1,False,,40,True,Performing Arts,426
 OPT-DN-025-05,DN-025,DN-025a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-DN-025-DN-025A,0,0,True,,50,True,Performing Arts,427
-OPT-DN-026-01,DN-026,DN-026a,Interior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-DN-026-DN-026A,1,1,False,,10,True,Performing Arts,429
+OPT-DN-026-01,DN-026,DN-026i,Interior windows and doors with glass can be covered with a single movement,,Inventory,Inventory,REC-DN-026-DN-026I,0,0,False,,10,True,Performing Arts,429
 OPT-DN-026-02,DN-026,DN-026b,Exterior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-DN-026-DN-026B,1,1,False,,20,True,Performing Arts,430
 OPT-DN-026-03,DN-026,DN-026i,There is an area large enough for a full class to easily get out of sight to shelter-in-place (without needing to cover windows or doors with glass),,Inventory,Inventory,REC-DN-026-DN-026I,0,0,False,,30,True,Performing Arts,431
 OPT-DN-026-04,DN-026,DN-026d,Interior door hardware is lockable from inside the space with a push button or thumb turn lock,1,Source,SingleResponse,SR-DN-026-DN-026D,1,1,False,,40,True,Performing Arts,432
@@ -5125,7 +5125,7 @@ OPT-RH-015-01,RH-015,RH-015a,A thermostat is provided that has adjustable temper
 OPT-RH-015-02,RH-015,RH-015a,A thermostat is provided that does not have adjustable temperature controls,0.5,Source,SingleResponse,SR-RH-015-RH-015A,1,1,False,,20,True,Music,356
 OPT-RH-015-03,RH-015,RH-015a,Only a temperature sensor is provided,0.5,Source,SingleResponse,SR-RH-015-RH-015A,1,1,False,,30,True,Music,357
 OPT-RH-015-04,RH-015,RH-015a,No thermostat or sensor is present in the space,0,Source,SingleResponse,SR-RH-015-RH-015A,1,1,False,,40,True,Music,358
-OPT-RH-016-01,RH-016,RH-016a,Interior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-RH-016-RH-016A,1,1,False,,10,True,Music,360
+OPT-RH-016-01,RH-016,RH-016i,Interior windows and doors with glass can be covered with a single movement,,Inventory,Inventory,REC-RH-016-RH-016I,0,0,False,,10,True,Music,360
 OPT-RH-016-02,RH-016,RH-016b,Exterior windows and doors with glass can be covered with a single movement,1,Source,SingleResponse,SR-RH-016-RH-016B,1,1,False,,20,True,Music,361
 OPT-RH-016-03,RH-016,RH-016i,There is an area large enough for a full class to easily get out of sight to shelter-in-place (without needing to cover windows or doors with glass),,Inventory,Inventory,REC-RH-016-RH-016I,0,0,False,,30,True,Music,362
 OPT-RH-016-04,RH-016,RH-016d,Interior door hardware is lockable from inside the space with a push button or thumb turn lock,1,Source,SingleResponse,SR-RH-016-RH-016D,1,1,False,,40,True,Music,363
@@ -5191,7 +5191,7 @@ OPT-GE-004-04,GE-004,GE-004a,The layout of the school is difficult to navigate a
 OPT-GE-005-01,GE-005,GE-005a,"Yes, most or all of the school is clearly divided into neighborhoods through layout",1,Source,SingleResponse,SR-GE-005-GE-005A,1,1,False,,10,True,General,22
 OPT-GE-005-02,GE-005,GE-005a,"Yes, neighborhoods are clearly defined through signage but not through layout",0.5,Source,SingleResponse,SR-GE-005-GE-005A,1,1,False,,20,True,General,23
 OPT-GE-005-03,GE-005,GE-005a,"No, there are few or no clearly defined neighborhoods",0,Source,SingleResponse,SR-GE-005-GE-005A,1,1,False,,30,True,General,24
-OPT-GE-006-01,GE-006,GE-006a,This school is a single building,,Excluded / not applicable,SingleResponse,SR-GE-006-GE-006A,0,0,True,,10,True,General,26
+OPT-GE-006-01,GE-006,GE-006a,This school is a single building,1,Source,SingleResponse,SR-GE-006-GE-006A,1,1,False,,10,True,General,26
 OPT-GE-006-02,GE-006,GE-006a,Yes,1,Source,SingleResponse,SR-GE-006-GE-006A,1,1,False,,20,True,General,27
 OPT-GE-006-03,GE-006,GE-006a,No,0,Source,SingleResponse,SR-GE-006-GE-006A,1,1,False,,30,True,General,28
 OPT-GE-006-04,GE-006,GE-006a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-GE-006-GE-006A,0,0,True,,40,True,General,29

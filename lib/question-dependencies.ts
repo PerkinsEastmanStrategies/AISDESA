@@ -40,12 +40,33 @@ export function isExteriorWindowsParentQuestion(
   )
 }
 
+export function isWindowCoveringsQuestion(
+  question: Pick<EsaQuestion, "question">,
+): boolean {
+  return /^what window coverings are provided on exterior windows/i.test(question.question.trim())
+}
+
 /** Dependent questions skipped when the parent exterior-windows answer is "No". */
 export function isExteriorWindowsSkipWhenNoDependent(
   question: Pick<EsaQuestion, "question">,
 ): boolean {
   const text = question.question.trim()
-  return /^Select all that apply \(exterior windows/i.test(text)
+  return (
+    /^Select all that apply \(exterior windows/i.test(text) ||
+    isWindowCoveringsQuestion(question)
+  )
+}
+
+export function isGroupRoomCountQuestion(
+  question: Pick<EsaQuestion, "question">,
+): boolean {
+  return /^how many (small )?group rooms/i.test(question.question.trim())
+}
+
+export function isDistributedGroupRoomsQuestion(
+  question: Pick<EsaQuestion, "question">,
+): boolean {
+  return /are the small group rooms distributed throughout/i.test(question.question.trim())
 }
 
 /**
@@ -70,6 +91,25 @@ function responseValue(response: RoomQuestionResponse | undefined): string | und
 function isParentAnsweredNo(parentId: string, responses: RoomQuestionResponse[]): boolean {
   const parent = responses.find((r) => r.questionId === parentId)
   return responseValue(parent) === "No"
+}
+
+function isZeroCountAnswer(value: string | undefined): boolean {
+  return String(value ?? "").trim() === "0"
+}
+
+function answeredGroupRoomCountIsZero(
+  responses: RoomQuestionResponse[],
+  questions: readonly EsaQuestion[],
+): boolean {
+  const answers = questions
+    .filter((question) => isGroupRoomCountQuestion(question))
+    .map((question) => responseValue(responses.find((r) => r.questionId === question.questionId)))
+    .filter((value) => value != null && String(value).trim() !== "")
+  return answers.length > 0 && answers.every((value) => isZeroCountAnswer(value))
+}
+
+function distributedGroupRoomsQuestionIds(questions: readonly EsaQuestion[]): string[] {
+  return questions.filter((question) => isDistributedGroupRoomsQuestion(question)).map((q) => q.questionId)
 }
 
 function questionIdsAfterParent(
@@ -132,6 +172,15 @@ function isSkippedByExteriorWindowsNo(
   return false
 }
 
+function isSkippedByNoGroupRooms(
+  questionId: string,
+  responses: RoomQuestionResponse[],
+  questions: readonly EsaQuestion[],
+): boolean {
+  if (!distributedGroupRoomsQuestionIds(questions).includes(questionId)) return false
+  return answeredGroupRoomCountIsZero(responses, questions)
+}
+
 export function isExteriorWindowsNo(
   responses: RoomQuestionResponse[],
   questions?: readonly EsaQuestion[],
@@ -151,6 +200,9 @@ export function isSkippedDependentQuestion(
 ): boolean {
   if (isSkippedAfterAvailabilityNo(questionId, responses, questions)) return true
   if (questions?.length && isSkippedByExteriorWindowsNo(questionId, responses, questions)) {
+    return true
+  }
+  if (questions?.length && isSkippedByNoGroupRooms(questionId, responses, questions)) {
     return true
   }
   return false
@@ -211,6 +263,10 @@ export function dependentQuestionDisabledReason(
     return "Skipped — no exterior windows in this space."
   }
 
+  if (questions?.length && isSkippedByNoGroupRooms(questionId, responses, questions)) {
+    return "Skipped — no group rooms in this neighborhood."
+  }
+
   if (!isSkippedDependentQuestion(questionId, responses, questions)) return undefined
   return "Skipped — this question does not apply based on a previous answer."
 }
@@ -248,6 +304,19 @@ export function applyQuestionDependencies(
 
     if (incomingQuestion && skipsAllRemainingQuestionsOnNo(incomingQuestion)) {
       for (const id of questionIdsAfterParent(incoming.questionId, questions)) {
+        map.delete(id)
+      }
+    }
+  }
+
+  if (questions?.length) {
+    const incomingQuestion = questions.find((q) => q.questionId === incoming.questionId)
+    if (
+      incomingQuestion &&
+      isGroupRoomCountQuestion(incomingQuestion) &&
+      answeredGroupRoomCountIsZero(Array.from(map.values()), questions)
+    ) {
+      for (const id of distributedGroupRoomsQuestionIds(questions)) {
         map.delete(id)
       }
     }
