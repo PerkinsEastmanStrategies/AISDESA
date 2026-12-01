@@ -5207,7 +5207,7 @@ OPT-GE-008-04,GE-008,GE-008d,None of the above,0,Source,SingleResponse,SR-GE-008
 OPT-GE-009-01,GE-009,GE-009a,Yes,1,Source,SingleResponse,SR-GE-009-GE-009A,1,1,False,,10,True,General,42
 OPT-GE-009-02,GE-009,GE-009a,No,0,Source,SingleResponse,SR-GE-009-GE-009A,1,1,False,,20,True,General,43
 OPT-GE-009-03,GE-009,GE-009a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-GE-009-GE-009A,0,0,True,,30,True,General,44
-OPT-GE-010-01,GE-010,GE-010a,This school is a single story,1,Source,SingleResponse,SR-GE-010-GE-010A,1,1,True,,10,True,General,46
+OPT-GE-010-01,GE-010,GE-010a,This school is a single story,1,Source,SingleResponse,SR-GE-010-GE-010A,1,1,False,,10,True,General,46
 OPT-GE-010-02,GE-010,GE-010a,0,0,Source,SingleResponse,SR-GE-010-GE-010A,1,1,False,,20,True,General,47
 OPT-GE-010-03,GE-010,GE-010a,1,0.5,Source,SingleResponse,SR-GE-010-GE-010A,1,1,False,,30,True,General,48
 OPT-GE-010-04,GE-010,GE-010a,2+,1,Source,SingleResponse,SR-GE-010-GE-010A,1,1,False,,40,True,General,49
