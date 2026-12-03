@@ -207,6 +207,41 @@ function desktopFilenameFromDbRow(row: FloorPlanManifestDbRow): string {
   return row.mobile_filename?.trim() || ""
 }
 
+function normalizeName(value: string): string {
+  return value.toUpperCase().replace(/\s+/g, " ").trim()
+}
+
+function coreSchoolName(value: string): string {
+  return normalizeName(value).replace(/\s+(ELEMENTARY|MIDDLE|HIGH|ECHS|ES|MS|HS|ALT)$/i, "")
+}
+
+function equivalentManifestNames(value: string): string[] {
+  const name = normalizeName(value)
+  if (!name) return []
+  const names = new Set([name, coreSchoolName(name)])
+  if (/\sK-3$/.test(name)) names.add(name.replace(/\sK-3$/, " ES"))
+  if (/\sES$/.test(name)) names.add(name.replace(/\sES$/, " K-3"))
+  if (/\s4-6$/.test(name)) names.add(name.replace(/\s4-6$/, " INTERMEDIATE"))
+  if (/\sINTERMEDIATE$/.test(name)) names.add(name.replace(/\sINTERMEDIATE$/, " 4-6"))
+  return [...names].filter(Boolean)
+}
+
+function rowManifestNames(row: FloorPlanManifestRow): string[] {
+  return [row.schoolName, row.updatedName].filter(Boolean).flatMap((name) => equivalentManifestNames(name!))
+}
+
+function namesOverlap(left: string[], right: string[]): boolean {
+  if (!left.length || !right.length) return false
+  const wanted = new Set(left)
+  return right.some((name) => wanted.has(name))
+}
+
+function manifestGroupKey(campusId: string, schoolName: string): string {
+  const name = normalizeName(schoolName)
+  if (campusId && name) return `${campusId}::${name}`
+  return campusId || name
+}
+
 function supabaseRowsToManifest(rows: FloorPlanManifestDbRow[]): FloorPlanManifestRow[] {
   const byKey = new Map<string, FloorPlanManifestRow>()
 
@@ -219,7 +254,7 @@ function supabaseRowsToManifest(rows: FloorPlanManifestDbRow[]): FloorPlanManife
     const filename = desktopFilenameFromDbRow(row)
     if (!levelId || !filename || !isFloorPlanSvgFilename(filename)) continue
 
-    const key = campusId || schoolName.toUpperCase().replace(/\s+/g, " ")
+    const key = manifestGroupKey(campusId, schoolName)
     let existing = byKey.get(key)
     if (!existing) {
       existing = {
@@ -366,18 +401,20 @@ function matchManifestRow(
   displayName: string,
   campusId: string,
 ): FloorPlanManifestRow | undefined {
-  const normalizedName = schoolName.toUpperCase().replace(/\s+/g, " ").trim()
-  const normalizedDisplay = displayName.toUpperCase().replace(/\s+/g, " ").trim()
-  return manifest.find((row) => {
-    const rowName = row.schoolName.toUpperCase().replace(/\s+/g, " ").trim()
-    const updatedName = row.updatedName?.toUpperCase().replace(/\s+/g, " ").trim()
-    return (
-      rowName === normalizedName ||
-      rowName === normalizedDisplay ||
-      (!!updatedName && (updatedName === normalizedName || updatedName === normalizedDisplay)) ||
-      (!!row.campusId && !!campusId && row.campusId === campusId)
-    )
-  })
+  const namesToTry = [schoolName, displayName].filter(Boolean)
+  for (const name of namesToTry) {
+    const wanted = equivalentManifestNames(name)
+    const matches = manifest.filter((row) => namesOverlap(wanted, rowManifestNames(row)))
+    if (matches.length === 1) return matches[0]
+    if (matches.length > 1) {
+      const withCampus = campusId ? matches.filter((row) => row.campusId === campusId) : matches
+      return withCampus[0] ?? matches[0]
+    }
+  }
+
+  if (!campusId) return undefined
+  const byCampus = manifest.filter((row) => row.campusId === campusId)
+  if (byCampus.length === 1) return byCampus[0]
 }
 
 export function getManifestRowForAisdSchool(
