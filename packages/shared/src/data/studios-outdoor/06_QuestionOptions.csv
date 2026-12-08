@@ -310,9 +310,9 @@ OPT-OD-031-07,OD-031,OD-031g,None of the above,0,Source,SingleResponse,SR-OD-031
 OPT-OD-032-01,OD-032,OD-032a,Yes,1,Source,SingleResponse,SR-OD-032-OD-032A,1,1,False,,10,True,Outdoor Spaces,194
 OPT-OD-032-02,OD-032,OD-032a,No,0,Source,SingleResponse,SR-OD-032-OD-032A,1,1,False,,20,True,Outdoor Spaces,195
 OPT-OD-032-03,OD-032,OD-032a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-OD-032-OD-032A,0,0,True,,30,True,Outdoor Spaces,196
-OPT-OD-033-01,OD-033,OD-033a,Yes,1,Source,SingleResponse,SR-OD-033-OD-033A,1,1,False,,10,True,Outdoor Spaces,198
-OPT-OD-033-02,OD-033,OD-033a,No,0,Assumed: No = 0,SingleResponse,SR-OD-033-OD-033A,1,1,False,,20,True,Outdoor Spaces,199
-OPT-OD-033-03,OD-033,OD-033a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-OD-033-OD-033A,0,0,True,,30,True,Outdoor Spaces,200
+OPT-OD-033-01,OD-033,OD-033i,Yes,,Inventory,Inventory,REC-OD-033-OD-033I,0,0,False,,10,True,Outdoor Spaces,198
+OPT-OD-033-02,OD-033,OD-033i,No,,Inventory,Inventory,REC-OD-033-OD-033I,0,0,False,,20,True,Outdoor Spaces,199
+OPT-OD-033-03,OD-033,OD-033i,Unable to assess (note reason),,Inventory,Inventory,REC-OD-033-OD-033I,0,0,True,,30,True,Outdoor Spaces,200
 OPT-OD-034-01,OD-034,OD-034a,Yes,1,Source,SingleResponse,SR-OD-034-OD-034A,1,1,False,,10,True,Outdoor Spaces,202
 OPT-OD-034-02,OD-034,OD-034a,No,0,Source,SingleResponse,SR-OD-034-OD-034A,1,1,False,,20,True,Outdoor Spaces,203
 OPT-OD-034-03,OD-034,OD-034a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-OD-034-OD-034A,0,0,True,,30,True,Outdoor Spaces,204
@@ -2211,9 +2211,9 @@ OPT-MC-005-08,MC-005,MC-005h,None of the above,0,Source,SingleResponse,SR-MC-005
 OPT-MC-006-01,MC-006,MC-006a,0,0,Source,SingleResponse,SR-MC-006-MC-006A,1,1,False,,10,True,Library Media Center,37
 OPT-MC-006-02,MC-006,MC-006a,1,0.5,Source,SingleResponse,SR-MC-006-MC-006A,1,1,False,,20,True,Library Media Center,38
 OPT-MC-006-03,MC-006,MC-006a,2+,1,Source,SingleResponse,SR-MC-006-MC-006A,1,1,False,,30,True,Library Media Center,39
-OPT-MC-007-01,MC-007,MC-007a,0,0,Source,SingleResponse,SR-MC-007-MC-007A,1,1,False,,10,True,Library Media Center,41
-OPT-MC-007-02,MC-007,MC-007a,1,0.5,Source,SingleResponse,SR-MC-007-MC-007A,1,1,False,,20,True,Library Media Center,42
-OPT-MC-007-03,MC-007,MC-007a,2+,1,Source,SingleResponse,SR-MC-007-MC-007A,1,1,False,,30,True,Library Media Center,43
+OPT-MC-007-01,MC-007,MC-007i,0,,Inventory,Inventory,REC-MC-007-MC-007I,0,0,False,,10,True,Library Media Center,41
+OPT-MC-007-02,MC-007,MC-007i,1,,Inventory,Inventory,REC-MC-007-MC-007I,0,0,False,,20,True,Library Media Center,42
+OPT-MC-007-03,MC-007,MC-007i,2+,,Inventory,Inventory,REC-MC-007-MC-007I,0,0,False,,30,True,Library Media Center,43
 OPT-MC-008-01,MC-008,MC-008a,Quiet reading,1,Source,SingleResponse,SR-MC-008-MC-008A,1,1,False,,10,True,Library Media Center,45
 OPT-MC-008-02,MC-008,MC-008b,Individual/group research,1,Source,SingleResponse,SR-MC-008-MC-008B,1,1,False,,20,True,Library Media Center,46
 OPT-MC-008-03,MC-008,MC-008c,Small group collaboration,1,Source,SingleResponse,SR-MC-008-MC-008C,1,1,False,,30,True,Library Media Center,47
@@ -2724,14 +2724,14 @@ OPT-AT-004-04,AT-004,AT-004i,Health studio/team meeting,,Inventory,Inventory,REC
 OPT-AT-004-05,AT-004,AT-004i,Table and chair storage,,Inventory,Inventory,REC-AT-004-AT-004I,0,0,False,,50,True,Athletics & Wellness,504
 OPT-AT-004-06,AT-004,AT-004i,Group rooms (small),,Inventory,Inventory,REC-AT-004-AT-004I,0,0,False,,60,True,Athletics & Wellness,505
 OPT-AT-004-07,AT-004,AT-004i,None of the above,,Inventory,Inventory,REC-AT-004-AT-004I,0,0,False,,70,True,Athletics & Wellness,506
-OPT-AT-005-01,AT-005,AT-005a,0,0,Source,SingleResponse,SR-AT-005-AT-005A,1,1,False,,10,True,Athletics & Wellness,508
-OPT-AT-005-02,AT-005,AT-005a,1-2,0.33,Source,SingleResponse,SR-AT-005-AT-005A,1,1,False,,20,True,Athletics & Wellness,509
-OPT-AT-005-03,AT-005,AT-005a,3-4,0.66,Source,SingleResponse,SR-AT-005-AT-005A,1,1,False,,30,True,Athletics & Wellness,510
-OPT-AT-005-04,AT-005,AT-005a,5+,1,Source,SingleResponse,SR-AT-005-AT-005A,1,1,False,,40,True,Athletics & Wellness,511
-OPT-AT-006-01,AT-006,AT-006a,0,0,Source,SingleResponse,SR-AT-006-AT-006A,1,1,False,,10,True,Athletics & Wellness,513
-OPT-AT-006-02,AT-006,AT-006a,1-2,0.33,Source,SingleResponse,SR-AT-006-AT-006A,1,1,False,,20,True,Athletics & Wellness,514
-OPT-AT-006-03,AT-006,AT-006a,3,0.66,Source,SingleResponse,SR-AT-006-AT-006A,1,1,False,,30,True,Athletics & Wellness,515
-OPT-AT-006-04,AT-006,AT-006a,4+,1,Source,SingleResponse,SR-AT-006-AT-006A,1,1,False,,40,True,Athletics & Wellness,516
+OPT-AT-005-01,AT-005,AT-005i,0,,Inventory,Inventory,REC-AT-005-AT-005I,0,0,False,,10,True,Athletics & Wellness,508
+OPT-AT-005-02,AT-005,AT-005i,1-2,,Inventory,Inventory,REC-AT-005-AT-005I,0,0,False,,20,True,Athletics & Wellness,509
+OPT-AT-005-03,AT-005,AT-005i,3-4,,Inventory,Inventory,REC-AT-005-AT-005I,0,0,False,,30,True,Athletics & Wellness,510
+OPT-AT-005-04,AT-005,AT-005i,5+,,Inventory,Inventory,REC-AT-005-AT-005I,0,0,False,,40,True,Athletics & Wellness,511
+OPT-AT-006-01,AT-006,AT-006i,0,,Inventory,Inventory,REC-AT-006-AT-006I,0,0,False,,10,True,Athletics & Wellness,513
+OPT-AT-006-02,AT-006,AT-006i,1-2,,Inventory,Inventory,REC-AT-006-AT-006I,0,0,False,,20,True,Athletics & Wellness,514
+OPT-AT-006-03,AT-006,AT-006i,3,,Inventory,Inventory,REC-AT-006-AT-006I,0,0,False,,30,True,Athletics & Wellness,515
+OPT-AT-006-04,AT-006,AT-006i,4+,,Inventory,Inventory,REC-AT-006-AT-006I,0,0,False,,40,True,Athletics & Wellness,516
 OPT-AT-007-01,AT-007,AT-007i,0,,Inventory,Inventory,REC-AT-007-AT-007I,0,0,False,,10,True,Athletics & Wellness,518
 OPT-AT-007-02,AT-007,AT-007i,1,,Inventory,Inventory,REC-AT-007-AT-007I,0,0,False,,20,True,Athletics & Wellness,519
 OPT-AT-007-03,AT-007,AT-007i,2+,,Inventory,Inventory,REC-AT-007-AT-007I,0,0,False,,30,True,Athletics & Wellness,520
@@ -2902,10 +2902,10 @@ OPT-DC-005-02,DC-005,DC-005a,"A single, centrally located Dining Commons",1,Sour
 OPT-DC-005-03,DC-005,DC-005a,A single Dining Commons that is not centrally located,0,Source,SingleResponse,SR-DC-005-DC-005A,1,1,False,,30,True,Food Service,25
 OPT-DC-005-04,DC-005,DC-005a,Other (please note),0,Source,SingleResponse,SR-DC-005-DC-005A,1,1,False,,40,True,Food Service,26
 OPT-DC-005-05,DC-005,DC-005a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-DC-005-DC-005A,0,0,True,,50,True,Food Service,27
-OPT-DC-006-01,DC-006,DC-006a,2,0.33,Source,SingleResponse,SR-DC-006-DC-006A,1,1,False,,10,True,Food Service,29
-OPT-DC-006-02,DC-006,DC-006a,3,0.66,Source,SingleResponse,SR-DC-006-DC-006A,1,1,False,,20,True,Food Service,30
-OPT-DC-006-03,DC-006,DC-006a,4+,1,Source,SingleResponse,SR-DC-006-DC-006A,1,1,False,,30,True,Food Service,31
-OPT-DC-006-04,DC-006,DC-006a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-DC-006-DC-006A,0,0,True,,40,True,Food Service,32
+OPT-DC-006-01,DC-006,DC-006i,2,,Inventory,Inventory,REC-DC-006-DC-006I,0,0,False,,10,True,Food Service,29
+OPT-DC-006-02,DC-006,DC-006i,3,,Inventory,Inventory,REC-DC-006-DC-006I,0,0,False,,20,True,Food Service,30
+OPT-DC-006-03,DC-006,DC-006i,4+,,Inventory,Inventory,REC-DC-006-DC-006I,0,0,False,,30,True,Food Service,31
+OPT-DC-006-04,DC-006,DC-006i,Unable to assess (note reason),,Inventory,Inventory,REC-DC-006-DC-006I,0,0,True,,40,True,Food Service,32
 OPT-DC-007-01,DC-007,DC-007a,Yes,1,Source,SingleResponse,SR-DC-007-DC-007A,1,1,False,,10,True,Food Service,34
 OPT-DC-007-02,DC-007,DC-007a,No,0,Source,SingleResponse,SR-DC-007-DC-007A,1,1,False,,20,True,Food Service,35
 OPT-DC-007-03,DC-007,DC-007a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-DC-007-DC-007A,0,0,True,,30,True,Food Service,36
@@ -2965,10 +2965,10 @@ OPT-DC-023-01,DC-023,DC-023a,Adjacent with an operable partition between the two
 OPT-DC-023-02,DC-023,DC-023a,Adjacent or in close proximity,1,Source,SingleResponse,SR-DC-023-DC-023A,1,1,False,,20,True,Food Service,106
 OPT-DC-023-03,DC-023,DC-023a,Not in close proximity,0,Source,SingleResponse,SR-DC-023-DC-023A,1,1,False,,30,True,Food Service,107
 OPT-DC-023-04,DC-023,DC-023a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-DC-023-DC-023A,0,0,True,,40,True,Food Service,108
-OPT-DC-024-01,DC-024,DC-024a,Adjacent with an operable partition between the two spaces,1,Source,SingleResponse,SR-DC-024-DC-024A,1,1,False,,10,True,Food Service,110
-OPT-DC-024-02,DC-024,DC-024a,Adjacent or in close proximity,1,Source,SingleResponse,SR-DC-024-DC-024A,1,1,False,,20,True,Food Service,111
-OPT-DC-024-03,DC-024,DC-024a,Not in close proximity,0,Source,SingleResponse,SR-DC-024-DC-024A,1,1,False,,30,True,Food Service,112
-OPT-DC-024-04,DC-024,DC-024a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-DC-024-DC-024A,0,0,True,,40,True,Food Service,113
+OPT-DC-024-01,DC-024,DC-024i,Adjacent with an operable partition between the two spaces,,Inventory,Inventory,REC-DC-024-DC-024I,0,0,False,,10,True,Food Service,110
+OPT-DC-024-02,DC-024,DC-024i,Adjacent or in close proximity,,Inventory,Inventory,REC-DC-024-DC-024I,0,0,False,,20,True,Food Service,111
+OPT-DC-024-03,DC-024,DC-024i,Not in close proximity,,Inventory,Inventory,REC-DC-024-DC-024I,0,0,False,,30,True,Food Service,112
+OPT-DC-024-04,DC-024,DC-024i,Unable to assess (note reason),,Inventory,Inventory,REC-DC-024-DC-024I,0,0,True,,40,True,Food Service,113
 OPT-DC-025-01,DC-025,DC-025a,There is an auxiliary entry near the Dining Commons that can be used independently from the rest of the campus,1,Source,SingleResponse,SR-DC-025-DC-025A,1,1,False,,10,True,Food Service,115
 OPT-DC-025-02,DC-025,DC-025b,"There are exterior doors from the Dining Commons that allow intuitive access from the parking lot (i.e., walkways lead from the parking lot)",1,Source,SingleResponse,SR-DC-025-DC-025B,1,1,False,,20,True,Food Service,116
 OPT-DC-025-03,DC-025,DC-025c,None of the above,0,Source,SingleResponse,SR-DC-025-DC-025C,1,1,False,,30,True,Food Service,117
@@ -3025,9 +3025,9 @@ OPT-EM-004-01,EM-004,EM-004i,Adjacent with an operable partition between the two
 OPT-EM-004-02,EM-004,EM-004i,Adjacent or in close proximity,,Inventory,Inventory,REC-EM-004-EM-004I,0,0,False,,20,True,Empower Center,16
 OPT-EM-004-03,EM-004,EM-004i,Not in close proximity,,Inventory,Inventory,REC-EM-004-EM-004I,0,0,False,,30,True,Empower Center,17
 OPT-EM-004-04,EM-004,EM-004i,Unable to assess (note reason),,Inventory,Inventory,REC-EM-004-EM-004I,0,0,True,,40,True,Empower Center,18
-OPT-EM-005-01,EM-005,EM-005a,Yes,1,Source,SingleResponse,SR-EM-005-EM-005A,1,1,False,,10,True,Empower Center,20
-OPT-EM-005-02,EM-005,EM-005a,No,0,Source,SingleResponse,SR-EM-005-EM-005A,1,1,False,,20,True,Empower Center,21
-OPT-EM-005-03,EM-005,EM-005a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-EM-005-EM-005A,0,0,True,,30,True,Empower Center,22
+OPT-EM-005-01,EM-005,EM-005i,Yes,,Inventory,Inventory,REC-EM-005-EM-005I,0,0,False,,10,True,Empower Center,20
+OPT-EM-005-02,EM-005,EM-005i,No,,Inventory,Inventory,REC-EM-005-EM-005I,0,0,False,,20,True,Empower Center,21
+OPT-EM-005-03,EM-005,EM-005i,Unable to assess (note reason),,Inventory,Inventory,REC-EM-005-EM-005I,0,0,True,,30,True,Empower Center,22
 OPT-EM-006-01,EM-006,EM-006a,0,0,Source,SingleResponse,SR-EM-006-EM-006A,1,1,False,,10,True,Empower Center,24
 OPT-EM-006-02,EM-006,EM-006a,1,0.25,Source,SingleResponse,SR-EM-006-EM-006A,1,1,False,,20,True,Empower Center,25
 OPT-EM-006-03,EM-006,EM-006a,2,0.5,Source,SingleResponse,SR-EM-006-EM-006A,1,1,False,,30,True,Empower Center,26
@@ -3215,9 +3215,9 @@ OPT-NH-009-03,NH-009,NH-009a,Unable to assess (note reason),,Excluded / not appl
 OPT-NH-010-01,NH-010,NH-010i,Yes,,Inventory,Inventory,REC-NH-010-NH-010I,0,0,False,,10,True,Neighborhoods,54
 OPT-NH-010-02,NH-010,NH-010i,No,,Inventory,Inventory,REC-NH-010-NH-010I,0,0,False,,20,True,Neighborhoods,55
 OPT-NH-010-03,NH-010,NH-010i,Unable to assess (note reason),,Inventory,Inventory,REC-NH-010-NH-010I,0,0,True,,30,True,Neighborhoods,56
-OPT-NH-011-01,NH-011,NH-011a,None,0,Source,SingleResponse,SR-NH-011-NH-011A,1,1,False,,10,True,Neighborhoods,58
-OPT-NH-011-02,NH-011,NH-011a,1,0.5,Source,SingleResponse,SR-NH-011-NH-011A,1,1,False,,20,True,Neighborhoods,59
-OPT-NH-011-03,NH-011,NH-011a,2+,1,Source,SingleResponse,SR-NH-011-NH-011A,1,1,False,,30,True,Neighborhoods,60
+OPT-NH-011-01,NH-011,NH-011i,None,,Inventory,Inventory,REC-NH-011-NH-011I,0,0,False,,10,True,Neighborhoods,58
+OPT-NH-011-02,NH-011,NH-011i,1,,Inventory,Inventory,REC-NH-011-NH-011I,0,0,False,,20,True,Neighborhoods,59
+OPT-NH-011-03,NH-011,NH-011i,2+,,Inventory,Inventory,REC-NH-011-NH-011I,0,0,False,,30,True,Neighborhoods,60
 OPT-NH-012-01,NH-012,NH-012a,Within the neighborhood,1,Source,SingleResponse,SR-NH-012-NH-012A,1,1,False,,10,True,Neighborhoods,62
 OPT-NH-012-02,NH-012,NH-012a,Directly adjacent to the neighborhood,0.5,Source,SingleResponse,SR-NH-012-NH-012A,1,1,False,,20,True,Neighborhoods,63
 OPT-NH-012-03,NH-012,NH-012a,Neither,0,Source,SingleResponse,SR-NH-012-NH-012A,1,1,False,,30,True,Neighborhoods,64
@@ -4557,10 +4557,10 @@ OPT-TA-018-06,TA-018,TA-018a,Unable to assess (note reason),,Excluded / not appl
 OPT-TA-019-01,TA-019,TA-019a,Yes,1,Source,SingleResponse,SR-TA-019-TA-019A,1,1,False,,10,True,Performing Arts,101
 OPT-TA-019-02,TA-019,TA-019a,No,0,Source,SingleResponse,SR-TA-019-TA-019A,1,1,False,,20,True,Performing Arts,102
 OPT-TA-019-03,TA-019,TA-019a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-TA-019-TA-019A,0,0,True,,30,True,Performing Arts,103
-OPT-TA-020-01,TA-020,TA-020a,Direct access to the Empower Center,1,Source,SingleResponse,SR-TA-020-TA-020A,1,1,False,,10,True,Performing Arts,105
-OPT-TA-020-02,TA-020,TA-020a,Visibility into the Empower Center only,0.5,Source,SingleResponse,SR-TA-020-TA-020A,1,1,False,,20,True,Performing Arts,106
-OPT-TA-020-03,TA-020,TA-020a,Neither access nor visibility,0,Source,SingleResponse,SR-TA-020-TA-020A,1,1,False,,30,True,Performing Arts,107
-OPT-TA-020-04,TA-020,TA-020a,Unable to assess (note reason),,Excluded / not applicable,SingleResponse,SR-TA-020-TA-020A,0,0,True,,40,True,Performing Arts,108
+OPT-TA-020-01,TA-020,TA-020i,Direct access to the Empower Center,,Inventory,Inventory,REC-TA-020-TA-020I,0,0,False,,10,True,Performing Arts,105
+OPT-TA-020-02,TA-020,TA-020i,Visibility into the Empower Center only,,Inventory,Inventory,REC-TA-020-TA-020I,0,0,False,,20,True,Performing Arts,106
+OPT-TA-020-03,TA-020,TA-020i,Neither access nor visibility,,Inventory,Inventory,REC-TA-020-TA-020I,0,0,False,,30,True,Performing Arts,107
+OPT-TA-020-04,TA-020,TA-020i,Unable to assess (note reason),,Inventory,Inventory,REC-TA-020-TA-020I,0,0,True,,40,True,Performing Arts,108
 OPT-TA-021-01,TA-021,TA-021a,0,0,Source,SingleResponse,SR-TA-021-TA-021A,1,1,False,,10,True,Performing Arts,110
 OPT-TA-021-02,TA-021,TA-021a,1,0.5,Source,SingleResponse,SR-TA-021-TA-021A,1,1,False,,20,True,Performing Arts,111
 OPT-TA-021-03,TA-021,TA-021a,2+,1,Source,SingleResponse,SR-TA-021-TA-021A,1,1,False,,30,True,Performing Arts,112
@@ -4680,8 +4680,8 @@ OPT-BB-006-01,BB-006,BB-006i,Tackstrip,,Inventory,Inventory,REC-BB-006-BB-006I,0
 OPT-BB-006-02,BB-006,BB-006i,Tackboard,,Inventory,Inventory,REC-BB-006-BB-006I,0,0,False,,20,True,Performing Arts,263
 OPT-BB-006-03,BB-006,BB-006i,Tackwall,,Inventory,Inventory,REC-BB-006-BB-006I,0,0,False,,30,True,Performing Arts,264
 OPT-BB-006-04,BB-006,BB-006i,Magnetic markerboard,,Inventory,Inventory,REC-BB-006-BB-006I,0,0,False,,40,True,Performing Arts,265
-OPT-BB-006-05,BB-006,BB-006a,Display Case,1,Source,SingleResponse,SR-BB-006-BB-006A,1,1,False,,50,True,Performing Arts,266
-OPT-BB-006-06,BB-006,BB-006b,None of the above,0,Source,SingleResponse,SR-BB-006-BB-006B,1,1,False,,60,True,Performing Arts,267
+OPT-BB-006-05,BB-006,BB-006i,Display Case,,Inventory,Inventory,REC-BB-006-BB-006I,0,0,False,,50,True,Performing Arts,266
+OPT-BB-006-06,BB-006,BB-006i,None of the above,,Inventory,Inventory,REC-BB-006-BB-006I,0,0,False,,60,True,Performing Arts,267
 OPT-BB-007-01,BB-007,BB-007a,None,0,Source,SingleResponse,SR-BB-007-BB-007A,1,1,False,,10,True,Performing Arts,269
 OPT-BB-007-02,BB-007,BB-007a,<4 linear feet,0.33,Source,SingleResponse,SR-BB-007-BB-007A,1,1,False,,20,True,Performing Arts,270
 OPT-BB-007-03,BB-007,BB-007a,4 to <8 linear feet,0.66,Source,SingleResponse,SR-BB-007-BB-007A,1,1,False,,30,True,Performing Arts,271
