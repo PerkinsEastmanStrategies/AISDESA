@@ -130,14 +130,14 @@ export interface ParsedSurveyPhotoPath {
 }
 
 function parseFilenameStem(filename: string): { stem: string; photoId?: string } {
-  const withoutExt = filename.replace(/\.jpg$/i, "")
+  const withoutExt = filename.replace(/\.jpe?g$/i, "")
   return { stem: withoutExt }
 }
 
 /** Parse a storage object path back into survey metadata (for bucket listing). */
 export function parseSurveyPhotoStoragePath(path: string): ParsedSurveyPhotoPath | null {
   const trimmed = path.trim().replace(/^\/+/, "")
-  if (!trimmed.toLowerCase().endsWith(".jpg")) return null
+  if (!/\.jpe?g$/i.test(trimmed)) return null
 
   const segments = trimmed.split("/").filter(Boolean)
   if (segments.length < 4) return null
@@ -151,7 +151,7 @@ export function parseSurveyPhotoStoragePath(path: string): ParsedSurveyPhotoPath
     const roomId = fourth
     const spaceType = segments[5]
     if (segments.length >= 7) {
-      const photoId = segments[6].replace(/\.jpg$/i, "")
+      const photoId = segments[6].replace(/\.jpe?g$/i, "")
       if (!roomId || !spaceType || !photoId) return null
       return {
         path: trimmed,
@@ -182,7 +182,7 @@ export function parseSurveyPhotoStoragePath(path: string): ParsedSurveyPhotoPath
   if (fourth === "prewalk") {
     if (segments.length >= 6) {
       const spaceType = segments[4]
-      const photoId = segments[5].replace(/\.jpg$/i, "")
+      const photoId = segments[5].replace(/\.jpe?g$/i, "")
       if (!spaceType || !photoId) return null
       return {
         path: trimmed,
@@ -195,7 +195,7 @@ export function parseSurveyPhotoStoragePath(path: string): ParsedSurveyPhotoPath
         photoId,
       }
     }
-    const spaceType = segments[4]?.replace(/\.jpg$/i, "")
+    const spaceType = segments[4]?.replace(/\.jpe?g$/i, "")
     if (!spaceType) return null
     return {
       path: trimmed,
@@ -214,7 +214,7 @@ export function parseSurveyPhotoStoragePath(path: string): ParsedSurveyPhotoPath
   // Multi-photo question: .../{roomId}/{questionId}/{photoId}.jpg
   if (segments.length >= 6) {
     const questionId = segments[4]
-    const photoId = segments[5].replace(/\.jpg$/i, "")
+    const photoId = segments[5].replace(/\.jpe?g$/i, "")
     if (!roomId || !questionId || !photoId) return null
     return {
       path: trimmed,
@@ -230,7 +230,7 @@ export function parseSurveyPhotoStoragePath(path: string): ParsedSurveyPhotoPath
   }
 
   // Legacy single-photo question: .../{roomId}/{questionId}.jpg
-  const questionId = segments.slice(4).join("/").replace(/\.jpg$/i, "")
+  const questionId = segments.slice(4).join("/").replace(/\.jpe?g$/i, "")
   if (!roomId || !questionId) return null
 
   return {

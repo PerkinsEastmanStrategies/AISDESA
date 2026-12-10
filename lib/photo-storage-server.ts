@@ -108,31 +108,43 @@ interface StorageListEntry {
   metadata: Record<string, unknown> | null
 }
 
-const MAX_LISTED_PHOTOS = 250
+const MAX_LISTED_PHOTOS = 10_000
+const LIST_PAGE_SIZE = 1000
+
+function isJpegObjectName(name: string): boolean {
+  return /\.jpe?g$/i.test(name)
+}
 
 async function listStoragePrefix(prefix: string): Promise<StorageListEntry[]> {
   const bucket = photosBucketName()
-  const response = await fetch(`${supabaseUrl()}/storage/v1/object/list/${encodeURIComponent(bucket)}`, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${supabaseUploadKey()}`,
-      apikey: supabaseUploadKey(),
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      prefix,
-      limit: 1000,
-      offset: 0,
-      sortBy: { column: "name", order: "asc" },
-    }),
-  })
+  const entries: StorageListEntry[] = []
+  for (let offset = 0; ; offset += LIST_PAGE_SIZE) {
+    const response = await fetch(`${supabaseUrl()}/storage/v1/object/list/${encodeURIComponent(bucket)}`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${supabaseUploadKey()}`,
+        apikey: supabaseUploadKey(),
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        prefix,
+        limit: LIST_PAGE_SIZE,
+        offset,
+        sortBy: { column: "name", order: "asc" },
+      }),
+    })
 
-  if (!response.ok) {
-    const detail = await response.text().catch(() => "")
-    throw new Error(detail || `Supabase list failed (${response.status})`)
+    if (!response.ok) {
+      const detail = await response.text().catch(() => "")
+      throw new Error(detail || `Supabase list failed (${response.status})`)
+    }
+
+    const page = (await response.json()) as StorageListEntry[]
+    if (!Array.isArray(page) || !page.length) break
+    entries.push(...page)
+    if (page.length < LIST_PAGE_SIZE) break
   }
-
-  return (await response.json()) as StorageListEntry[]
+  return entries
 }
 
 async function walkJpegPaths(prefix: string, results: string[], depth: number): Promise<void> {
@@ -143,8 +155,7 @@ async function walkJpegPaths(prefix: string, results: string[], depth: number): 
     if (results.length >= MAX_LISTED_PHOTOS) break
     const childPath = `${prefix}${entry.name}`
     const isFolder = entry.id === null
-    const isJpeg = entry.name.toLowerCase().endsWith(".jpg")
-    if (!isFolder && isJpeg) {
+    if (!isFolder && isJpegObjectName(entry.name)) {
       results.push(childPath)
       continue
     }
